@@ -1,6 +1,6 @@
 # Matheus Nicéas
 
-Engenharia de Dados, com foco em SAP Analytics. Nas horas livres, crio ferramentas para Linux.
+Engenharia de Dados, com foco em SAP Analytics. Entusiasta do mundo open source, crio ferramentas para Linux nas horas livres.
 
 ## Tecnologias
 
