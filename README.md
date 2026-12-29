@@ -6,7 +6,7 @@ Engenharia de Dados, com foco em SAP Analytics. Nas horas livres, crio ferrament
 
 - **SAP:** BW/ECC, HANA, BODS, SuccessFactors
 - **Dados:** SQL, NoSQL, ETL, Databricks
-- **Nuvem e IA:** Azure, GenAI
+- **Nuvem e IA:** Azure, GenAI, Claude, Kiro, AI-DLC (AWS)
 - **Programação:** Python, Shell Script
 - **Ambiente:** Linux, Git
 
